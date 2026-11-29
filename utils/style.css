@@ -1,0 +1,248 @@
+nav{
+    background-color: black;
+    padding: 1% ;
+    width: 98%;
+    border-bottom: 1px solid rgb(139, 122, 37);
+    font-size: 18px;
+
+}
+body{
+    margin: 0%;
+    padding: 0%;
+    background-color: black;
+    color: white;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(206, 206, 206);
+    font-weight: bold;
+    font-size: larger;
+    font-style: inherit;
+}
+main{
+    text-align: left;
+    padding: 2%;
+}
+.nikkei1 img{
+   width: 100%;
+   max-width: 1000px;
+    height: 500px;
+    display: block;
+    margin: 5% auto;
+    object-fit: cover;
+    object-position:center 75%;
+}
+
+.antetitulo{
+    font-size: 17px;
+}
+.informacion{
+    text-align: center;
+    margin: 10%;
+    width: 80%;
+    font-size: 29px;
+}
+.titulo3{
+    font-size: 20px;
+}
+.antetitulo2{
+    font-size: 15px;
+    padding: 3% 0;
+    text-align: left;
+    width: 20%;
+    margin-left: 0;
+}
+.titulo1{
+    font-size: 50px;
+    text-align: left;
+    font-weight: 400 bold;
+    padding: 0%;
+}
+.subtitulo{
+    font-size: 19px;
+    text-align: left;
+    width: 50%;
+    border-bottom: 1px solid rgb(214, 165, 42);
+    padding-bottom: 4%;
+}
+.introcarta{
+    font-size: 18px;
+    width: 30%;
+    text-align: left;
+    margin-left: 0;
+    padding: 5% 0;
+    padding-top: 0%;
+}
+.intro{
+    font-size: 30px;
+    padding-top: 6%;
+    padding-bottom: 1%;
+}
+.cevicheSalvaje{
+    height: 500px;
+    width: 350px;
+    padding-top: 0%;
+}
+.lado-derecho{
+    width: 80%;
+    padding-top: 250px;
+}
+.seccion-categoria{
+    display: flex;
+}
+.platos{
+    font-size: 18px;
+    border-bottom: 1px solid rgb(191, 147, 37);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+.platos:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+.section-categoria2{
+    display: flex;
+    margin-top: 50px;
+
+}
+.lado-izquierdo2{
+    padding-top: 100px;
+    font-size: 19px;
+    text-align: left;
+    padding-bottom: 5%;
+    max-width: 350px;
+}
+.lado-derecho2{
+    width: 80%;
+    padding-top: 268px;
+    margin-left: 150px;
+}
+.Tigre{
+    width: 370px;
+   max-width: 700px;
+    height: 450px;
+    display: block;
+    padding-top: 40px;
+    object-fit: cover;
+    object-position:center 75%;
+    margin-left: -5px;
+}
+.platos2{
+     font-size: 18px;
+    border-bottom: 1px solid rgb(198, 152, 35);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+.platos2:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+.section-categoria3{
+    display: flex;
+    margin-top: 50px;
+}
+.lado-izquierdo3{
+    padding-top: 100px;
+    font-size: 19px;
+    text-align: left;
+    padding-bottom: 5%;
+    max-width: 350px;
+}
+.lado-derecho3{
+    width: 80%;
+    padding-top: 268px;
+    margin-left: 150px;
+}
+.woks-2{
+    width: 370px;
+   max-width: 700px;
+    height: 450px;
+    display: block;
+    padding-top: 40px;
+    object-fit: cover;
+    object-position:center 75%;
+    margin-left: -5px;
+}
+.platos3{
+     font-size: 18px;
+    border-bottom: 1px solid rgb(198, 152, 35);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+.platos3:last-child{
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+.atencion-derecha{
+    display: flex;
+    flex-direction: column;  
+    align-items: flex-end;   
+    gap: 20px;  
+}
+.restaurante{
+    width: 600px;
+    height: auto;
+    padding-top: 60px;
+    margin-top: 250px;
+    margin-right: 50px;
+}
+.atencion-izquierda{
+    padding-top: 80px;
+    font-size: 20px;
+}
+.title{
+    font-size: 22px;
+    padding-top: 0;
+}
+.info{
+    font-size: 18px;
+    margin-bottom: 60px;
+    padding-top: 30px;
+}
+.atencion-nikkei{
+   display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.horario{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    font-size: 18px;
+    border-bottom: 1px solid rgb(198, 152, 35);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+.espacio-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    margin-bottom: 20px; /* Espacio pequeño entre el label y su input */
+}
+
+.espacio-grupo label {
+    font-weight: bold;
+    font-size: 14px;
+}
+.linea-1{
+    width: 800px;
+    border-bottom: 2px solid rgb(198, 152, 35);
+    margin-top: 80px;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto
+}
+.espacio-grupo input {
+    padding: 6px;
+    font-size: 12px;
+    padding-top: 2px;
+}
